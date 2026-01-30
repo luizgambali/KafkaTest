@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36121.58 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KafkaTest.Producer", "src\KafkaTest.Producer\KafkaTest.Producer.csproj", "{FDED96D4-29C2-4F77-874C-1C0D42A5D352}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KafkaTest.Consumer", "src\KafkaTest.Consumer\KafkaTest.Consumer.csproj", "{A60A583F-52D6-4DFA-B6AA-5E2A6FBF916A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FDED96D4-29C2-4F77-874C-1C0D42A5D352}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FDED96D4-29C2-4F77-874C-1C0D42A5D352}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FDED96D4-29C2-4F77-874C-1C0D42A5D352}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FDED96D4-29C2-4F77-874C-1C0D42A5D352}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A60A583F-52D6-4DFA-B6AA-5E2A6FBF916A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A60A583F-52D6-4DFA-B6AA-5E2A6FBF916A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A60A583F-52D6-4DFA-B6AA-5E2A6FBF916A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A60A583F-52D6-4DFA-B6AA-5E2A6FBF916A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7CE2ED9A-2E40-4BE1-80FD-9D98D5F5FA76}
+	EndGlobalSection
+EndGlobal
